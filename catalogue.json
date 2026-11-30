@@ -66,6 +66,17 @@
       "size": 60039,
       "unpacked_size": 73375,
       "sha256": "91291510433b37901cfec5ff5e69774846a810a679c9707406864a999b8d58c1"
+    },
+    {
+      "id": "remastered-player-submarine",
+      "name": "Remastered Player Submarine",
+      "description": "A remastered version of the player sub, inspired by the original box art and cutscenes.",
+      "version": "1.3.1",
+      "min_game_version": "1.1.4",
+      "url": "https://github.com/Hendar23/OpenSC-Mods/releases/download/remastered-player-submarine-v1.3.1/remastered-player-submarine-1.3.1.zip",
+      "size": 5363616,
+      "unpacked_size": 5666574,
+      "sha256": "82fce2eff30e1a5dacfe77d26002a88786f8382c32cb94abad66887a4b8d6227"
     }
   ]
 }
