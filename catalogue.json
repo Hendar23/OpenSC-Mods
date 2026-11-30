@@ -77,6 +77,17 @@
       "size": 5363616,
       "unpacked_size": 5666574,
       "sha256": "82fce2eff30e1a5dacfe77d26002a88786f8382c32cb94abad66887a4b8d6227"
+    },
+    {
+      "id": "marine-biome",
+      "name": "Marine Biome",
+      "description": "Scattered marine scenery and ocean plants by lugiagames and corals by arvart-lit",
+      "version": "0.4.4",
+      "min_game_version": "1.1.4",
+      "url": "https://github.com/Hendar23/OpenSC-Mods/releases/download/marine-biome-v0.4.4/marine-biome-0.4.4.zip",
+      "size": 71829189,
+      "unpacked_size": 71835469,
+      "sha256": "97dd522b9c137e3e3d8cbd64a66e9602e13a1efb0a9806a61c42fd21643284c4"
     }
   ]
 }
