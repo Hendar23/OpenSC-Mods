@@ -5,12 +5,12 @@
       "id": "upscaled-textures",
       "name": "Upscaled Textures",
       "description": "Upscaled textures.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "min_game_version": "0.8.2",
-      "url": "https://github.com/Hendar23/OpenSC-Mods/releases/download/upscaled-textures-v1.0.0/upscaled-textures-1.0.0.zip",
-      "size": 464855713,
-      "unpacked_size": 465428817,
-      "sha256": "b408234a9d4ded786110063c081d66282075cae28a95886388c78d4f298af57c"
+      "url": "https://github.com/Hendar23/OpenSC-Mods/releases/download/upscaled-textures-v1.0.1/upscaled-textures-1.0.1.zip",
+      "size": 464757586,
+      "unpacked_size": 465366575,
+      "sha256": "8b0a055d9121376724c20fa416861ec48b6ba3de7bf9111ab785cc2b8d4081b6"
     },
     {
       "id": "clownfish",
