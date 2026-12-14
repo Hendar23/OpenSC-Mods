@@ -88,6 +88,17 @@
       "size": 71829189,
       "unpacked_size": 71835469,
       "sha256": "97dd522b9c137e3e3d8cbd64a66e9602e13a1efb0a9806a61c42fd21643284c4"
+    },
+    {
+      "id": "british-coins",
+      "name": "British Coins",
+      "description": "Replaces the single salvage coin with all 8 British decimal coins.",
+      "version": "1.0",
+      "min_game_version": "1.1.6",
+      "url": "https://github.com/Hendar23/OpenSC-Mods/releases/download/british-coins-v1.0/british-coins-1.0.zip",
+      "size": 15839506,
+      "unpacked_size": 16140937,
+      "sha256": "9f6936576fc43274fbcd12f71b72a40139322da56c2e506e03cebcdc07b87194"
     }
   ]
 }
